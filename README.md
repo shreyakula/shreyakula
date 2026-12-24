@@ -21,7 +21,7 @@ Hi, I'm Shreya
 
 <br>
 
-I study computer science and interaction design through Georgia Tech's Computational Media program. I'm interested in how good interface design and thoughtful engineering can make complex tools easier to use.
+I study Computer Science and Interaction Design at Georgia Tech. I'm interested in how good interface design and thoughtful engineering can make complex tools easier to use.
 
 I enjoy building full-stack applications, experimenting with applied AI, and turning data into interfaces people can explore. I like working across the stack, from figuring out what a tool needs to do to designing how someone will actually use it.
 
