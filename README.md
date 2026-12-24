@@ -9,7 +9,7 @@ Hi, I'm Shreya
 <br>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,react,vite,mysql,html,css,git,github,aws,vercel,supabase" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,vite,nodejs,express,html,css,mysql,postgres,firebase,git,github,aws,vercel,supabase,figma&amp;perline=10" alt="Python, Java, C, JavaScript, TypeScript, React, Vite, Node.js, Express, HTML, CSS, MySQL, PostgreSQL, Firebase, Git, GitHub, AWS, Vercel, Supabase, Figma" />
 </p>
 
 <br>
@@ -21,11 +21,9 @@ Hi, I'm Shreya
 
 <br>
 
-This is a space where I explore ideas, build things that spark my curiosity, and share pieces of my journey as a developer. Some days you'll find code, while other days you'll find design experiments or something new that caught my interest.
+I study Computational Media at Georgia Tech and build software at the intersection of applied machine learning, full-stack development, and interaction design. I'm especially interested in making complex systems easier to use.
 
-I'm a Computer Science student with a passion for AI and machine learning, data science, and software development. I love creating things that are both useful and enjoyable to interact with.
-
-For me, coding is more than solving problems. It's a creative outlet. I enjoy combining technology with design to bring ideas to life and continuously learning how things work behind the scenes.
+At ASW, I built an operations portal that brought scheduling, documents, and time tracking into one place. At Georgia State's TReNDS Center, I worked on machine learning and visualization for neuroimaging research. I also developed [CueIn](https://github.com/shreyakula/CueIn), a webcam-based ASL practice tool that won Georgia State's Best Senior Design Project Award.
 
 <div align="left">
 
