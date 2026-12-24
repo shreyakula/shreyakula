@@ -21,9 +21,9 @@ Hi, I'm Shreya
 
 <br>
 
-I study Computational Media at Georgia Tech and build software at the intersection of applied machine learning, full-stack development, and interaction design. I'm especially interested in making complex systems easier to use.
+I study computer science and interaction design through Georgia Tech's Computational Media program. I'm interested in how good interface design and thoughtful engineering can make complex tools easier to use.
 
-At ASW, I built an operations portal that brought scheduling, documents, and time tracking into one place. At Georgia State's TReNDS Center, I worked on machine learning and visualization for neuroimaging research. I also developed [CueIn](https://github.com/shreyakula/CueIn), a webcam-based ASL practice tool that won Georgia State's Best Senior Design Project Award.
+I enjoy building full-stack applications, experimenting with applied AI, and turning data into interfaces people can explore. I like working across the stack, from figuring out what a tool needs to do to designing how someone will actually use it.
 
 <div align="left">
 
