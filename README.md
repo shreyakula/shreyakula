@@ -6,11 +6,6 @@ Hi, I'm Shreya
 <img src="https://raw.githubusercontent.com/shreyakula/shreyakula/main/assets/bunny.png" width="50" style="vertical-align:middle"/>
 </h1>
 
-<p>
-  <img src="https://raw.githubusercontent.com/shreyakula/shreyakula/main/assets/butterfly.gif" width="30"/>
-  Welcome to my little corner of GitHub!
-</p>
-
 <br>
 
 <p>
@@ -34,7 +29,7 @@ For me, coding is more than solving problems. It's a creative outlet. I enjoy co
 
 <div align="left">
 
-### <img src="https://raw.githubusercontent.com/shreyakula/shreyakula/main/assets/heart.png" width="20" style="vertical-align:middle"/> Currently Exploring
+### <img src="https://raw.githubusercontent.com/shreyakula/shreyakula/main/assets/butterfly.gif" width="30"/> Currently Exploring
 
 </div>
 
